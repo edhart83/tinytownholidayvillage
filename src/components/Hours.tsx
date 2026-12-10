@@ -20,18 +20,18 @@ export default function Hours() {
 
             <div className="bg-gradient-to-br from-green-900/40 to-green-800/40 backdrop-blur-sm p-8 rounded-2xl border border-green-500/30 text-center">
               <Calendar className="w-12 h-12 text-yellow-300 mx-auto mb-4" />
-              <h3 className="text-2xl font-bold text-white mb-2">Opening Day</h3>
-              <p className="text-2xl font-bold text-yellow-300">December 1st, 2026</p>
+              <h3 className="text-2xl font-bold text-white mb-2">Last Night</h3>
+              <p className="text-2xl font-bold text-yellow-300">January 12th, 2027</p>
             </div>
           </div>
 
-          <div className="bg-yellow-900/20 backdrop-blur-sm border-2 border-yellow-500/50 rounded-2xl p-8 shadow-lg">
+          <div className="bg-green-900/20 backdrop-blur-sm border-2 border-green-500/50 rounded-2xl p-8 shadow-lg">
             <div className="flex items-start gap-4">
-              <AlertCircle className="w-8 h-8 text-yellow-400 flex-shrink-0 mt-1" />
+              <AlertCircle className="w-8 h-8 text-green-400 flex-shrink-0 mt-1" />
               <div>
-                <h3 className="text-xl font-bold text-yellow-300 mb-3">Important Notice</h3>
+                <h3 className="text-xl font-bold text-green-300 mb-3">🎄 TINY TOWN HOLIDAY VILLAGE IS NOW OPEN!</h3>
                 <p className="text-gray-200 leading-relaxed text-lg">
-                  Tiny Town is currently closed. We open for the 2026 season on <strong>December 1st, 2026 at 5:00 PM</strong>. We can't wait to see you there!
+                  We are open nightly <strong>5:00 PM – 11:00 PM</strong> through <strong>January 12th, 2027</strong>. Come see the magic — we can't wait to see you!
                 </p>
               </div>
             </div>

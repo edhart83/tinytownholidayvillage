@@ -12,7 +12,7 @@ const faqs = [
   },
   {
     question: 'When are you open?',
-    answer: 'We open for the 2026 season on December 1st, 2026 at 5 PM. Nightly from 5 PM to 11 PM during the season.',
+    answer: 'We are NOW OPEN! Nightly from 5 PM to 11 PM through January 12th, 2027.',
   },
   {
     question: 'Do I need an RSVP?',
