@@ -61,7 +61,7 @@ export default function Hero() {
            <div className="inline-block px-6 py-2 bg-green-400/20 backdrop-blur-sm border-2 border-green-400 rounded-full">
             <p className="text-green-300 font-semibold flex items-center gap-2 justify-center">
               <Clock className="w-4 h-4" />
-              NOW OPEN — Nightly 5 PM–11 PM thru Jan 12th, 2027
+              NOW OPEN — Nightly 5 PM–10 PM thru Jan 12th, 2027
             </p>
           </div>
 

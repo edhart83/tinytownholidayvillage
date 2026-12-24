@@ -12,7 +12,7 @@ const faqs = [
   },
   {
     question: 'When are you open?',
-    answer: 'We are NOW OPEN! Nightly from 5 PM to 11 PM through January 12th, 2027.',
+    answer: 'We are NOW OPEN! Nightly from 5 PM to 10 PM through January 12th, 2027.',
   },
   {
     question: 'Do I need an RSVP?',
