@@ -15,7 +15,7 @@ export default function Hours() {
             <div className="bg-gradient-to-br from-red-900/40 to-red-800/40 backdrop-blur-sm p-8 rounded-2xl border border-red-500/30 text-center">
               <Clock className="w-12 h-12 text-yellow-300 mx-auto mb-4" />
               <h3 className="text-2xl font-bold text-white mb-2">Open Nightly</h3>
-              <p className="text-3xl font-bold text-yellow-300">5:00 PM – 11:00 PM</p>
+              <p className="text-3xl font-bold text-yellow-300">5:00 PM – 10:00 PM</p>
             </div>
 
             <div className="bg-gradient-to-br from-green-900/40 to-green-800/40 backdrop-blur-sm p-8 rounded-2xl border border-green-500/30 text-center">
@@ -31,7 +31,7 @@ export default function Hours() {
               <div>
                 <h3 className="text-xl font-bold text-green-300 mb-3">🎄 TINY TOWN HOLIDAY VILLAGE IS NOW OPEN!</h3>
                 <p className="text-gray-200 leading-relaxed text-lg">
-                  We are open nightly <strong>5:00 PM – 11:00 PM</strong> through <strong>January 12th, 2027</strong>. Come see the magic — we can't wait to see you!
+                  We are open nightly <strong>5:00 PM – 10:00 PM</strong> through <strong>January 12th, 2027</strong>. Come see the magic — we can't wait to see you!
                 </p>
               </div>
             </div>
