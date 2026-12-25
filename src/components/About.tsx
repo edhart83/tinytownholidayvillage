@@ -3,7 +3,7 @@ import { useState, useEffect, useCallback } from 'react';
 
 const allImages = Array.from({ length: 29 }, (_, i) => ({
   num: i + 1,
-  src: `/about-images/about-image-${i + 1}.jpg`,
+  src: `/about-images/about-image-${i + 1}.webp`,
   alt: `Tiny Town photo ${i + 1}`,
 }));
 
@@ -37,9 +37,11 @@ export default function About() {
       className={`${className} cursor-zoom-in overflow-hidden rounded-lg focus:outline-none`}
     >
       <img
-        src={`/about-images/about-image-${num}.jpg`}
+        src={`/about-images/about-image-${num}.webp`}
         alt={`Tiny Town photo ${num}`}
         className="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
+        loading="lazy"
+        decoding="async"
       />
     </button>
   );

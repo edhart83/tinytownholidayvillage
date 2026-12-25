@@ -26,8 +26,8 @@ export default function Hero() {
         loop
         muted
         playsInline
-        preload="auto"
-        poster="/tree.jpg"
+        preload="metadata"
+        poster="/tree.webp"
         className="absolute inset-0 w-full h-full object-cover pointer-events-none"
       >
         <source src="/walkthrough-snow.mp4" type="video/mp4" />

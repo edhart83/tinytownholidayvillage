@@ -4,33 +4,33 @@ import { useState, useEffect, useCallback } from 'react';
 const galleryItems = [
   {
     title: 'Tiny Houses Glow',
-    image: '/glow.jpg?auto=compress&cs=tinysrgb&w=600',
-    full: '/glow.jpg',
+    image: '/glow.webp',
+    full: '/glow.webp',
   },
   {
     title: 'The 30-Foot Tree',
-    image: '/tree.jpg?auto=compress&cs=tinysrgb&w=600',
-    full: '/tree.jpg',
+    image: '/tree.webp',
+    full: '/tree.webp',
   },
   {
     title: 'Stroll the Lane',
-    image: '/stroll.jpg?auto=compress&cs=tinysrgb&w=600',
-    full: '/stroll.jpg',
+    image: '/stroll.webp',
+    full: '/stroll.webp',
   },
   {
     title: 'Family Night',
-    image: '/family.jpg?auto=compress&cs=tinysrgb&w=600',
-    full: '/family.jpg',
+    image: '/family.webp',
+    full: '/family.webp',
   },
   {
     title: 'Warm Lights',
-    image: '/warm.jpg?auto=compress&cs=tinysrgb&w=600',
-    full: '/warm.jpg',
+    image: '/warm.webp',
+    full: '/warm.webp',
   },
   {
     title: 'Holiday Magic',
-    image: '/about-images/about-image-15.jpg?auto=compress&cs=tinysrgb&w=600',
-    full: '/about-images/about-image-15.jpg',
+    image: '/about-images/about-image-15.webp',
+    full: '/about-images/about-image-15.webp',
   },
 ];
 
@@ -89,6 +89,8 @@ export default function Gallery() {
                   src={item.image}
                   alt={item.title}
                   className="w-full h-64 object-cover"
+                  loading="lazy"
+                  decoding="async"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent flex items-end">
                   <div className="p-4 w-full">
