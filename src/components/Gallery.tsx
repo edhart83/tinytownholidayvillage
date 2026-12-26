@@ -89,7 +89,8 @@ export default function Gallery() {
                   src={item.image}
                   alt={item.title}
                   className="w-full h-64 object-cover"
-                  loading="lazy"
+                  loading={index === 0 ? 'eager' : 'lazy'}
+                  fetchPriority={index === 0 ? 'high' : 'auto'}
                   decoding="async"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent flex items-end">
